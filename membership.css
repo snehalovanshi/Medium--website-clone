@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #242424;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+}
+
+header a {
+    color: white;
+    background: #191919;
+    padding: 11px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    background: #f7f4ed;
+    padding: 75px 20px;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* Membership Cards */
+.membership {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 35px;
+    padding: 65px 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 340px;
+    padding: 40px 30px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.card h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.card p {
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.card a {
+    display: block;
+    text-align: center;
+    background: #191919;
+    color: white;
+    padding: 14px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 30px;
+}
+
+.card a:hover {
+    background: #444;
+}
+
+/* Premium Card */
+.premium {
+    background: #191919;
+    color: white;
+    border: 2px solid #191919;
+}
+
+.premium p {
+    color: #ddd;
+}
+
+.premium a {
+    background: white;
+    color: #191919;
+}
+
+.premium a:hover {
+    background: #ddd;
+}
+
+/* Benefits */
+.benefits {
+    background: #f7f4ed;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.benefits h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.benefit-list {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}

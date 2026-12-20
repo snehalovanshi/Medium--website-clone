@@ -1,0 +1,180 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #faf9f6;
+    color: #242424;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar h1 {
+    font-size: 35px;
+    letter-spacing: -2px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-right span {
+    color: gray;
+    font-size: 14px;
+}
+
+.nav-right a {
+    text-decoration: none;
+    color: black;
+}
+
+.publish {
+    background: #1a8917;
+    color: white;
+    border: none;
+    padding: 10px 23px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.publish:hover {
+    background: #126b10;
+    transform: scale(1.08);
+}
+
+.container {
+    width: 75%;
+    max-width: 850px;
+    margin: 55px auto;
+}
+
+.welcome {
+    text-align: center;
+    margin-bottom: 45px;
+    animation: fadeIn 1s ease;
+}
+
+.welcome h2 {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    color: #777;
+    font-size: 17px;
+}
+
+.editor {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.editor:hover {
+    box-shadow: 0 10px 35px rgba(0,0,0,0.10);
+}
+
+.title {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    padding: 15px 0;
+    margin-bottom: 20px;
+}
+
+.title::placeholder {
+    color: #aaa;
+}
+
+.toolbar {
+    display: flex;
+    gap: 15px;
+    padding: 15px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.toolbar button {
+    border: none;
+    background: #f2f2f2;
+    padding: 9px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.toolbar button:hover {
+    background: #222;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.writing-area {
+    min-height: 280px;
+    padding: 25px 0;
+    font-size: 20px;
+    line-height: 1.8;
+    outline: none;
+    color: #444;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+    color: gray;
+    font-size: 14px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 600px) {
+    .container {
+        width: 92%;
+    }
+
+    .editor {
+        padding: 20px;
+    }
+
+    .welcome h2 {
+        font-size: 27px;
+    }
+
+    .nav-right {
+        gap: 10px;
+    }
+
+    .nav-right span {
+        display: none;
+    }
+}

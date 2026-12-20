@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    min-height: 100vh;
+}
+
+/* Main Layout */
+.signin-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Left Section */
+.left-section {
+    width: 50%;
+    background: #f7f4ed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 70px;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+.left-section h2 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.left-section p {
+    font-size: 19px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Right Section */
+.right-section {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 380px;
+}
+
+.login-box h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 22px;
+    font-size: 15px;
+}
+
+.forgot {
+    display: block;
+    text-align: right;
+    color: #198754;
+    text-decoration: none;
+    margin-bottom: 25px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: #191919;
+    color: white;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #444;
+}
+
+.signup {
+    text-align: center;
+    margin-top: 28px;
+    color: #666;
+}
+
+.signup a {
+    color: #198754;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #333;
+    text-decoration: none;
+}
+
+@media(max-width: 750px) {
+    .signin-container {
+        flex-direction: column;
+    }
+
+    .left-section,
+    .right-section {
+        width: 100%;
+    }
+
+    .left-section {
+        padding: 35px;
+    }
+
+    .left-section h2 {
+        font-size: 38px;
+    }
+
+    .right-section {
+        padding: 40px 25px;
+    }
+}

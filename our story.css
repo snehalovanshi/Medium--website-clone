@@ -1,0 +1,59 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f0;
+}
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid black;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+header a {
+    color: black;
+    text-decoration: none;
+}
+
+.story, .mission, .join {
+    padding: 70px 12%;
+    text-align: center;
+}
+
+.story h1 {
+    font-size: 65px;
+}
+
+section h1 {
+    margin-bottom: 25px;
+}
+
+section p {
+    font-size: 21px;
+    line-height: 1.7;
+}
+
+.join {
+    background: #e8e8df;
+}
+
+.join a {
+    display: inline-block;
+    margin-top: 25px;
+    background: black;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+}
